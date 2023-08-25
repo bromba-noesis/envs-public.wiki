@@ -1,3 +1,3 @@
 | Date | Hour | Commit ID | Branch | Tag |
 |------|------|-----------|--------|-----|
-| env.myDate | $myHour | $CID | $myBranch | $myTag |
+| $GITHUB_ENV.myDate | $myHour | $CID | $myBranch | $myTag |
