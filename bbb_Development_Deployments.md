@@ -1,3 +1,3 @@
 | Date | Hour | Commit ID | Branch | Tag |
 |------|------|-----------|--------|-----|
-| $myDate | $myHour | $CID | $myBranch | $myTag |
+| $(date +'%Y%m%d') | $myHour | $CID | $myBranch | $myTag |
